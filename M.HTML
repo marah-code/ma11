@@ -1,0 +1,21 @@
+
+<input id="Test" type="number" placeholder="أدخل رقم">
+
+<button type="button" onclick="myFunction()">Submit</button>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+  let x = document.getElementById("Test").value;
+  let text;
+  if (x >= 1 && x <= 10) {
+    text = "إدخال صحيح ✅";
+    document.getElementById("demo").style.color = "green";
+  } else {
+    text = "خطأ: يرجى إدخال رقم بين 1 و 10 ❌";
+    document.getElementById("demo").style.color = "red";
+  }
+  document.getElementById("demo").innerHTML = text;
+}
+</script>
